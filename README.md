@@ -6,11 +6,11 @@ runtime images (Nginx, OpenJDK, Node.js, Python, ...).
 
 ## Image
 
-Published to GHCR on every push to `main`:
+Published to Docker Hub on every push to `main`:
 
 ```
-ghcr.io/nnp-platform-components-pcom/pcom-brc-ubuntu:22.04-v1
-ghcr.io/nnp-platform-components-pcom/pcom-brc-ubuntu:latest
+docker.io/nubons/pcom-brc-ubuntu:22.04-v1
+docker.io/nubons/pcom-brc-ubuntu:latest
 ```
 
 Multi-arch: `linux/amd64`, `linux/arm64`.
