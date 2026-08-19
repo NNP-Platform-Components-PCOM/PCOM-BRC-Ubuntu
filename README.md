@@ -9,8 +9,8 @@ runtime images (Nginx, OpenJDK, Node.js, Python, ...).
 Published to Docker Hub on every push to `main`:
 
 ```
-docker.io/nubons/pcom-brc-ubuntu:22.04-v1
-docker.io/nubons/pcom-brc-ubuntu:latest
+docker.io/nubonativesolution/pcom-brc-ubuntu:22.04-v1
+docker.io/nubonativesolution/pcom-brc-ubuntu:latest
 ```
 
 Multi-arch: `linux/amd64`, `linux/arm64`.
